@@ -1,0 +1,15 @@
+Notas do projeto - 2025-09-04 
+ 
+Data de criacao: 2025-09-04 
+ 
+Arquivos criados: 
+- index.html 
+- style.css 
+- script.js 
+- note.txt 
+ 
+Adicione suas anotacoes aqui... 
+
+
+w3school
+mozila web lib
